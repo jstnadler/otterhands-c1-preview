@@ -1,0 +1,229 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Otter Hands C1: a real camera for small hands (DRAFT landing page)</title>
+<meta name="description" content="Otter Hands C1: a real digital camera for a 4-year-old. Concept draft.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--kraft:#C9A87C;--kraft-d:#B8946A;--kraft-l:#DCC3A0;--ink:#161616;--paper:#F6EEDF;--neon:#E4FF00;--purple:#5B2A86;--blue:#1F3A93}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Outfit,system-ui,sans-serif;color:var(--ink);background:var(--kraft);line-height:1.55;
+background-image:radial-gradient(#00000012 1px,transparent 1.2px),radial-gradient(#ffffff14 1px,transparent 1.2px);background-size:7px 7px,11px 11px;background-position:0 0,3px 5px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.08;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.banner{background:var(--ink);color:var(--neon);font-size:13px;text-align:center;padding:7px 12px;letter-spacing:.02em}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:Fraunces,serif;font-weight:700;font-size:22px;text-decoration:none;color:var(--ink)}
+.brand .mark{width:46px;height:46px;background:var(--paper);border-radius:50%;border:3px solid var(--ink)}
+nav a{margin-left:22px;color:var(--ink);text-decoration:none;font-weight:500}
+.btn{display:inline-block;background:var(--ink);color:var(--neon);padding:14px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:3px solid var(--ink);transition:.15s}
+.btn:hover{background:var(--neon);color:var(--ink)}.btn.alt{background:transparent;color:var(--ink)}.btn.alt:hover{background:var(--paper)}
+.hero{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center;padding:36px 0 70px}
+.hero h1{font-size:clamp(40px,6vw,76px)}
+.hero p.lead{font-size:clamp(18px,2vw,22px);max-width:30em;margin:20px 0 28px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.stage{position:relative;height:440px}
+.stage>div{position:absolute;width:62%;filter:drop-shadow(0 18px 16px #00000040)}.stage .cam{width:100%;height:auto;display:block}
+.stage .a{left:0;top:30px;transform:rotate(-8deg)}.stage .b{right:0;top:120px;transform:rotate(6deg)}.stage .c{left:22%;top:230px;transform:rotate(-3deg);width:50%}
+section{padding:70px 0}
+.paper{background:var(--paper);border-top:4px solid var(--ink);border-bottom:4px solid var(--ink)}
+h2{font-size:clamp(32px,4.2vw,52px);margin-bottom:14px}.sub{max-width:40em;font-size:19px;margin:0 0 36px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;transform:rotate(-1.5deg)}
+.tile{margin:0;background:var(--kraft-l);border:3px solid var(--ink);border-radius:18px;padding:14px;box-shadow:6px 6px 0 var(--ink)}
+.tile:nth-child(even){transform:translateY(18px)}
+.tile.c{background:#f3e7d2}.tile .cam{width:100%;height:auto;display:block}
+.tile figcaption{display:flex;flex-direction:column;margin-top:10px;font-size:15px}.tile figcaption span{font-size:12px;opacity:.75;text-transform:uppercase;letter-spacing:.06em}
+.tile.i{border-style:dashed}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--paper);border:3px solid var(--ink);border-radius:18px;padding:24px}
+.card h3{font-size:24px;margin-bottom:8px}.card p{margin:0}
+.badge{display:inline-block;background:var(--neon);border:2px solid var(--ink);border-radius:999px;padding:2px 12px;font-size:13px;font-weight:600;margin-bottom:10px}
+.ph{border:3px dashed var(--ink);border-radius:18px;padding:22px;background:#ffffff55;font-size:15px}
+.cta-band{text-align:center;background:var(--ink);color:var(--paper);border-radius:28px;padding:60px 24px}
+.cta-band h2{color:var(--neon)}.cta-band form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.cta-band input{padding:14px 20px;border-radius:999px;border:3px solid var(--paper);min-width:260px;font:inherit}
+.cta-band .btn{background:var(--neon);color:var(--ink);border-color:var(--neon)}
+.cta-band small{display:block;margin-top:14px;opacity:.7}
+footer{padding:30px 0 50px;font-size:14px}
+.note{font-size:13px;background:#ffffff66;border-left:5px solid var(--ink);padding:10px 14px;margin-top:20px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}.stage{height:360px}.grid{grid-template-columns:repeat(2,1fr);transform:none}.cols{grid-template-columns:1fr}nav{display:none}}
+@media(max-width:480px){.stage{height:300px}.tile:nth-child(even){transform:none}}
+</style></head><body>
+<div class="banner">DRAFT concept page · no product for sale yet · items marked PLACEHOLDER are not final</div>
+<div class="wrap">
+<header class="top"><a class="brand" href="#"><svg xmlns="http://www.w3.org/2000/svg" class="mark" viewBox="0 0 212 212"><title>Otter Hands mark - holding a camera (draft)</title><g transform="translate(6,-14) scale(1.25)"><circle cx="33" cy="64" r="8" fill="#FFFFFF" stroke="#161616" stroke-width="4.5"/><circle cx="127" cy="64" r="8" fill="#FFFFFF" stroke="#161616" stroke-width="4.5"/><path d="M30 80 C30 46 54 32 80 32 C106 32 130 46 130 80 C130 108 108 122 80 122 C52 122 30 108 30 80Z" fill="#FFFFFF" stroke="#161616" stroke-width="4.5"/><path d="M57 92 L35 86" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/><path d="M57 98 L33 98" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/><path d="M56 103 L35 110" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/><path d="M103 92 L125 86" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/><path d="M103 98 L127 98" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/><path d="M104 103 L125 110" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/><circle cx="60" cy="70" r="5.5" fill="#161616"/><circle cx="61.8" cy="68.2" r="1.7" fill="#FFFFFF"/><path d="M53 59 Q60 55 67 59" stroke="#161616" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="100" cy="70" r="5.5" fill="#161616"/><circle cx="101.8" cy="68.2" r="1.7" fill="#FFFFFF"/><path d="M93 59 Q100 55 107 59" stroke="#161616" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M80 94 V98 M80 98 Q79 106 70 106 Q61 106 60 98 M80 98 Q81 106 90 106 Q99 106 100 98" stroke="#161616" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 85 Q80 79 90 85 Q88 94 80 95 Q72 94 70 85Z" fill="#161616"/><ellipse cx="76" cy="85" rx="3" ry="1.5" fill="#FFFFFF"/><circle cx="70" cy="96" r="1.1" fill="#161616"/><circle cx="66" cy="99" r="1.1" fill="#161616"/><circle cx="69" cy="101" r="1.1" fill="#161616"/><circle cx="90" cy="96" r="1.1" fill="#161616"/><circle cx="94" cy="99" r="1.1" fill="#161616"/><circle cx="91" cy="101" r="1.1" fill="#161616"/><rect x="94" y="108" width="11" height="6" rx="1.5" fill="#FFFFFF" stroke="#161616" stroke-width="3.5"/><rect x="47" y="113" width="66" height="36" rx="6" fill="#FFFFFF" stroke="#161616" stroke-width="4.5"/><path d="M49 124 H111" stroke="#161616" stroke-width="3"/><rect x="54" y="117" width="10" height="5" rx="1" fill="#161616"/><circle cx="80" cy="134" r="12.5" fill="#FFFFFF" stroke="#161616" stroke-width="4.5"/><circle cx="80" cy="134" r="6.5" fill="#161616"/><circle cx="77.5" cy="131.5" r="2" fill="#FFFFFF"/><g transform="rotate(-24 50 136)"><path d="M36 139 Q36 125 50 125 Q64 125 64 139 Q64 147 50 147 Q36 147 36 139Z" fill="#FFFFFF" stroke="#161616" stroke-width="4.5" stroke-linejoin="round"/><path d="M45 125 V131" stroke="#161616" stroke-width="3" stroke-linecap="round"/><path d="M55 125 V131" stroke="#161616" stroke-width="3" stroke-linecap="round"/></g><g transform="rotate(24 110 136)"><path d="M96 139 Q96 125 110 125 Q124 125 124 139 Q124 147 110 147 Q96 147 96 139Z" fill="#FFFFFF" stroke="#161616" stroke-width="4.5" stroke-linejoin="round"/><path d="M105 125 V131" stroke="#161616" stroke-width="3" stroke-linecap="round"/><path d="M115 125 V131" stroke="#161616" stroke-width="3" stroke-linecap="round"/></g></g></svg>Otter Hands</a><nav><a href="#colors">Colors</a><a href="#how">How it works</a><a href="#join">Get updates</a></nav></header>
+<div class="hero">
+<div><h1>A real camera for small hands.</h1>
+<p class="lead">C1 is a digital camera built for a 4-year-old: real buttons, a real viewfinder, and a body that feels like it belongs on a grown-up's shelf.</p>
+<div class="cta"><a class="btn" href="#join">Get launch updates</a><a class="btn alt" href="#colors">See the colors</a></div></div>
+<div class="stage" aria-hidden="false">
+<div class="a"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, h1 colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dh1" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000022"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#5B2A86"/><rect x="9" y="96" width="442" height="104" fill="url(#dh1)"/>
+<rect x="9" y="92" width="442" height="5" fill="#E4FF00"/><rect x="9" y="199" width="442" height="5" fill="#E4FF00"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg></div><div class="b"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, h2 colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dh2" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000022"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#1F3A93"/><rect x="9" y="96" width="442" height="104" fill="url(#dh2)"/>
+<rect x="9" y="92" width="442" height="5" fill="#E4FF00"/><rect x="9" y="199" width="442" height="5" fill="#E4FF00"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg></div><div class="c"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, h3 colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dh3" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000022"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#C8372D"/><rect x="9" y="96" width="442" height="104" fill="url(#dh3)"/>
+<rect x="9" y="92" width="442" height="5" fill="#2b2b2b"/><rect x="9" y="199" width="442" height="5" fill="#2b2b2b"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg></div>
+</div></div></div>
+
+<section class="paper" id="how"><div class="wrap">
+<h2>Built around how a 4-year-old actually plays</h2>
+<p class="sub">Most kids' cameras look cute and feel cheap. C1 is designed the other way around.</p>
+<div class="cols">
+<div class="card"><span class="badge">Design rule</span><h3>No words, anywhere</h3><p>Shapes, colors and pictures only, because the child can't read yet.</p></div>
+<div class="card"><span class="badge">Design rule</span><h3>Real, tactile buttons</h3><p>A shutter on top and two browse buttons on the back do everything. The touchscreen only mirrors them.</p></div>
+<div class="card"><span class="badge">Design rule</span><h3>Nothing to lose</h3><p>A tethered magnetic lens cap doubles as the on switch. Strap anchors are inside and the battery is sealed.</p></div>
+<div class="card"><span class="badge">Design rule</span><h3>Parents manage the photos</h3><p>There is no delete button on the camera. Photos move to a companion app over Wi-Fi.</p></div>
+<div class="card"><span class="badge">Design rule</span><h3>Looks like the real thing</h3><p>A retro rangefinder look: silver body, a leather-textured color band, and a see-through viewfinder.</p></div>
+<div class="card"><span class="badge">Goal</span><h3>Made to be dropped</h3><p>Designed to survive drops and to last about a week per charge. <em>(Design targets for the prototype; not yet verified specs.)</em></p></div>
+</div></div></section>
+
+<section id="colors"><div class="wrap">
+<h2>Pick a stripe.</h2>
+<p class="sub">The C1's leather-textured band is the color moment. Purple and deep blue, each with neon-yellow trim, are the two colorways in our design files so far. The dashed tiles are ideas we're considering.</p>
+<div class="grid"><figure class="tile c"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, purple colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dpurple" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#5B2A86"/><rect x="9" y="96" width="442" height="104" fill="url(#dpurple)"/>
+<rect x="9" y="92" width="442" height="5" fill="#E4FF00"/><rect x="9" y="199" width="442" height="5" fill="#E4FF00"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Purple stripe</b><span>Design files</span></figcaption></figure><figure class="tile c"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, deepblue colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="ddeepblue" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#1F3A93"/><rect x="9" y="96" width="442" height="104" fill="url(#ddeepblue)"/>
+<rect x="9" y="92" width="442" height="5" fill="#E4FF00"/><rect x="9" y="199" width="442" height="5" fill="#E4FF00"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#E4FF00" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Deep blue stripe</b><span>Design files</span></figcaption></figure><figure class="tile i"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, sky colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dsky" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#A9CBDD"/><rect x="9" y="96" width="442" height="104" fill="url(#dsky)"/>
+<rect x="9" y="92" width="442" height="5" fill="#2b2b2b"/><rect x="9" y="199" width="442" height="5" fill="#2b2b2b"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Sky blue</b><span>Concept idea, not decided</span></figcaption></figure><figure class="tile i"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, red colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dred" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#C8372D"/><rect x="9" y="96" width="442" height="104" fill="url(#dred)"/>
+<rect x="9" y="92" width="442" height="5" fill="#2b2b2b"/><rect x="9" y="199" width="442" height="5" fill="#2b2b2b"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Red</b><span>Concept idea, not decided</span></figcaption></figure><figure class="tile i"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, cream colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dcream" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#E6DCCB"/><rect x="9" y="96" width="442" height="104" fill="url(#dcream)"/>
+<rect x="9" y="92" width="442" height="5" fill="#2b2b2b"/><rect x="9" y="199" width="442" height="5" fill="#2b2b2b"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Cream</b><span>Concept idea, not decided</span></figcaption></figure><figure class="tile i"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, yellow colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dyellow" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#F2C300"/><rect x="9" y="96" width="442" height="104" fill="url(#dyellow)"/>
+<rect x="9" y="92" width="442" height="5" fill="#2b2b2b"/><rect x="9" y="199" width="442" height="5" fill="#2b2b2b"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Sunshine</b><span>Concept idea, not decided</span></figcaption></figure><figure class="tile i"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, olive colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dolive" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#7A8450"/><rect x="9" y="96" width="442" height="104" fill="url(#dolive)"/>
+<rect x="9" y="92" width="442" height="5" fill="#2b2b2b"/><rect x="9" y="199" width="442" height="5" fill="#2b2b2b"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Olive</b><span>Concept idea, not decided</span></figcaption></figure><figure class="tile i"><svg class="cam" viewBox="0 0 460 300" role="img" aria-label="C1 camera, front view, snake colorway concept">
+<rect x="150" y="6" width="64" height="24" rx="6" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<rect x="6" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="442" y="104" width="12" height="36" rx="3" fill="#8a8d92" stroke="#222" stroke-width="3"/>
+<rect x="6" y="28" width="448" height="266" rx="30" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<defs><pattern id="dsnake" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.2" fill="#00000030"/></pattern></defs>
+<rect x="9" y="96" width="442" height="104" fill="#2d2d2d"/><rect x="9" y="96" width="442" height="104" fill="url(#dsnake)"/>
+<rect x="9" y="92" width="442" height="5" fill="#2b2b2b"/><rect x="9" y="199" width="442" height="5" fill="#2b2b2b"/>
+<rect x="30" y="50" width="62" height="34" rx="5" fill="#8a8d92" stroke="#222" stroke-width="3"/><rect x="37" y="58" width="48" height="18" rx="3" fill="#15171a"/>
+<circle cx="230" cy="150" r="96" fill="#b8bbc0" stroke="#222" stroke-width="4"/>
+<circle cx="230" cy="150" r="84" fill="#2b2b2b" stroke="#222" stroke-width="3"/>
+<circle cx="230" cy="150" r="70" fill="#15171a" stroke="#333" stroke-width="2"/>
+<circle cx="230" cy="150" r="40" fill="#2a3036"/><ellipse cx="203" cy="118" rx="16" ry="8" fill="#ffffff55" transform="rotate(-14 203 118)"/>
+</svg><figcaption><b>Pattern band</b><span>Concept idea, not decided</span></figcaption></figure></div>
+<p class="note">PLACEHOLDER: these are flat illustrations drawn from the design colorway sheet, not photos. Replace with real product photography once the prototype is finished. Final colorways are not decided.</p>
+</div></section>
+
+<section class="paper"><div class="wrap">
+<h2>Made by a parent, tested by a 4-year-old</h2>
+<p class="sub">Otter Hands started with Justin's son Danya, who is the C1's first play-tester. The prototype is built and has been tested at home.</p>
+<div class="cols">
+<div class="ph"><b>PLACEHOLDER: photo</b><br>Danya with the C1 prototype (needs Justin's choice of photo).</div>
+<div class="ph"><b>PLACEHOLDER: story</b><br>Two or three sentences from Justin on why he built it. Draft from the design journal once he approves.</div>
+<div class="ph"><b>PLACEHOLDER: open source / kits</b><br>The plan includes maker kits and print files for parents who want to build. Details and tiers are not final, so no wording yet.</div>
+</div></div></section>
+
+<section id="join"><div class="wrap"><div class="cta-band">
+<h2>Be first to hear when C1 is ready.</h2>
+<p>Leave your email and we'll write when there's news. No spam.</p>
+<form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks (demo only)'"><input type="email" placeholder="you@example.com" aria-label="Email address" required><button class="btn" type="submit">Notify me</button></form>
+<small>PLACEHOLDER: form is not connected to any email service yet. Price and launch date: not announced.</small>
+</div></div></section>
+<footer><div class="wrap">© Otter Hands · Concept draft. Logo: "holding a camera" mark (draft); typeface (Fraunces + Outfit shown) not final.</div></footer>
+</body></html>
